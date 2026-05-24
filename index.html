@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="Width=device-width, initial-scale=1.0">
+    <title> MI web con Menus y formularios</title>
+    <link rel="stylesheet" href="Styles.css">
+
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Mi empresa</div>
+            <ul class="menu">
+                <li> <a href="#">Inicio</a></li>
+                <li> <a href="#">Servicios</a></li>
+                <li> <a href="#">Nosotros</a></li>
+                <li> <a href="#">Contactos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container">
+        <section class="form-section">
+            <h1>Registro de Empleados</h1>
+            <p>Pro favor, llenar los datos para procesar tu solicitud</p>
+
+            <form action="procesar.php" method="POST" class="formulario">
+                <div class="grupo">
+                    <label for="nombre">Nombre de empleado</label>
+                    <input type="text" id="nombre", name="nombre" placeholder="Ejm.  Jorge Martinez" required>
+
+                </div>
+                <div class="grupo">
+                    <label for="correo">Correo electronico</label>
+                    <input type="email" id="correo", name="correo" placeholder="correo@gmail.com" required>
+                </div>
+                <button type="submit" class="btn-enviar">Enviar Datos</button>
+            </form>
+        </section>
+
+    </main>
+
+</body>
+
+</html>
